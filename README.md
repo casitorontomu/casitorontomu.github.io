@@ -1,22 +1,14 @@
 # CASI TMU | Aerospace & Space Institute Website Redesign
 
-A static, responsive, GitHub Pages-ready redesign of the Canadian Aeronautics and Space Institute chapter at Toronto Metropolitan University. All website assets are local, and there are no npm dependencies, API keys, paid add-ons, or remote image hotlinks. The final design has a white/off-white visual system, navy text, gold accents, real event imagery, and a dark cinematic launch sequence.
+A static, responsive, GitHub Pages-ready redesign of the Canadian Aeronautics and Space Institute chapter at Toronto Metropolitan University. All website assets are local, and there are no npm dependencies, API keys, paid add-ons, or remote image hotlinks. 
 
 ## Project overview
 
-**Redesign lead:** Toqa Alshwatreh — Website Manager, CASI TMU (2026–2027)
+**Website Designer and Developer:** Toqa Alshwatreh — Website Manager, CASI TMU (2026–2027)
 
 **Intended public website:** [casitorontomu.github.io](https://casitorontomu.github.io/) (pending deployment and confirmation of GitHub organization availability).
 
-The project preserves the chapter’s existing public information and reorganizes it around a visual, event-focused experience. Toqa directed the design and content decisions, with AI-assisted development of the website and its conceptual rocket artwork. CASI TMU and the original creators are credited for the chapter branding, biographies and event imagery.
-
-### Highlights
-
-- Continuous-scroll cinematic rocket sequence: solid render, engineering wireframe, launch, and exhaust particles forming the actual CASI crest.
-- Six event records, a historical conference archive, 17 executive profiles, and 15 event photographs.
-- Responsive layout, event filters, searchable people directory, keyboard-accessible gallery, LinkedIn profiles and contact shortcuts.
-- Accessible reduced-motion treatment and a skip-animation control.
-- SEO metadata, canonical URLs, social-sharing previews, sitemap, and structured organization data.
+The project preserves the chapter’s existing public information and reorganizes it around a visual, event-focused experience. Toqa directed the design and content decisions. CASI TMU and the original creators are credited for the chapter branding, biographies and event imagery.
 
 **Technology:** HTML5, CSS3, JavaScript, Canvas 2D, local WebP images, and a Python standard-library build script. No package installation or paid hosting required.
 
