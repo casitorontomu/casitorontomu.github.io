@@ -1,6 +1,24 @@
-# CASI TMU website
+# CASI TMU | Aerospace & Space Institute Website Redesign
 
 A static, responsive, GitHub Pages-ready redesign of the Canadian Aeronautics and Space Institute chapter at Toronto Metropolitan University. All website assets are local, and there are no npm dependencies, API keys, paid add-ons, or remote image hotlinks. The final design has a white/off-white visual system, navy text, gold accents, real event imagery, and a dark cinematic launch sequence.
+
+## Project overview
+
+**Redesign lead:** Toqa Alshwatreh — Website Manager, CASI TMU (2026–2027)
+
+**Intended public website:** [casitorontomu.github.io](https://casitorontomu.github.io/) (pending deployment and confirmation of GitHub organization availability).
+
+The project preserves the chapter’s existing public information and reorganizes it around a visual, event-focused experience. Toqa directed the design and content decisions, with AI-assisted development of the website and its conceptual rocket artwork. CASI TMU and the original creators are credited for the chapter branding, biographies and event imagery.
+
+### Highlights
+
+- Continuous-scroll cinematic rocket sequence: solid render, engineering wireframe, launch, and exhaust particles forming the actual CASI crest.
+- Six event records, a historical conference archive, 17 executive profiles, and 15 event photographs.
+- Responsive layout, event filters, searchable people directory, keyboard-accessible gallery, LinkedIn profiles and contact shortcuts.
+- Accessible reduced-motion treatment and a skip-animation control.
+- SEO metadata, canonical URLs, social-sharing previews, sitemap, and structured organization data.
+
+**Technology:** HTML5, CSS3, JavaScript, Canvas 2D, local WebP images, and a Python standard-library build script. No package installation or paid hosting required.
 
 ## Preview locally
 
@@ -10,19 +28,26 @@ A static, responsive, GitHub Pages-ready redesign of the Canadian Aeronautics an
 
 ## Publish on GitHub Pages
 
-The generated HTML can be published directly, without a build workflow.
+This package is configured for the branded organization website **https://casitorontomu.github.io/**. The generated static files can be published directly; no build workflow, separate domain registration, CNAME file or purchase is needed.
 
-1. Back up the current CASIAero/Website repository (commit it or create a backup branch) before replacing the existing content. Review these files in a new branch if desired.
-2. Copy the files in this ZIP's root (including `index.html`, `assets/`, and `.nojekyll`) into the root of the target repository. Do not upload the enclosing ZIP itself. Leave unrelated repository history and settings intact.
-3. Commit and push the files to the branch selected for GitHub Pages. Under repository **Settings → Pages**, select **Deploy from a branch**, the intended branch, and `/ (root)`. If the existing repository uses another deployment workflow, check it before changing the source.
-4. When deployment completes, open `https://casiaero.github.io/Website/` and verify navigation, photographs and links. (If you deploy to a different account or repository, edit `site_url` in `site-data.json` and run `python3 build.py` before pushing.)
-5. The `404.html` page supports missing URLs. Internal links are relative so the site can run from a repository subpath or the root of a custom domain.
+1. With chapter approval, create or obtain access to a GitHub organization named `casitorontomu` if that name is available. Use the free plan and add a second authorized CASI administrator for continuity.
+2. In that organization, create a **public** repository named exactly `casitorontomu.github.io`.
+3. Extract this ZIP and upload its root contents into that repository, including `index.html`, `assets/` and the hidden `.nojekyll` file. Do not upload the enclosing ZIP itself.
+4. Commit the files on the `main` branch. Open repository **Settings → Pages**, choose **Deploy from a branch**, then select `main` and `/ (root)`. Save.
+5. When deployment succeeds, verify the public website and all navigation at https://casitorontomu.github.io/. Enable HTTPS if an option is presented.
+6. For the developer’s portfolio, maintain a personal repository named `CASI-TMU` containing the same approved source, with the branded live URL and project credit in its README. Pin the portfolio repository to the personal GitHub profile. Do not enable Pages on the personal copy; the branded site should be the canonical public website. Ensure commits are associated with the developer’s GitHub account.
 
-No domain purchase or GitHub administrator changes have been performed by this package.
+The old CASIAero/Website repository is a separate site; do not delete or overwrite it until CASI approves any migration. Once the new site is live, coordinate a link or redirect from the old address, and update the chapter’s official social profiles where authorized.
+
+If the organization name is unavailable, choose an approved alternate brand, update `site_url` in `site-data.json`, and rerun `python3 build.py` before deploying elsewhere.
+
+GitHub reference: https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site
+
+No account creation, deployment, domain purchase or GitHub administrator changes have been performed by this package.
 
 ## Custom domain: casitorontomu.ca (after registration)
 
-The site currently uses the existing GitHub Pages URL in its canonical links and sitemap. Only use the custom domain once the domain is registered and CASI controls its DNS.
+The site is configured for the intended branded GitHub Pages address, https://casitorontomu.github.io/. A custom domain is optional for the future; no purchase is required for the current plan. Only use a custom domain once CASI owns it and controls its DNS.
 
 1. Confirm domain availability and register `casitorontomu.ca` with a registrar that supports `.ca` domains.
 2. Follow GitHub's domain verification instructions and verify domain ownership in GitHub. Add the custom domain under the repository's **Settings → Pages → Custom domain** before configuring DNS. Keep GitHub's generated CNAME file in the publishing branch if branch publishing creates it.
@@ -35,7 +60,7 @@ Official GitHub reference: https://docs.github.com/en/pages/configuring-a-custom
 ## Search visibility
 
 - Unique HTML titles and descriptions, semantic static content, accessible navigation, canonical URLs, Open Graph/Twitter preview metadata, Organization JSON-LD, `sitemap.xml`, and `robots.txt` are included.
-- In Google Search Console, add the actual public website URL as a property, verify ownership with an approved method, then submit the publicly accessible `sitemap.xml`. Request indexing of the main pages. On the existing GitHub Pages project, submit `https://casiaero.github.io/Website/sitemap.xml`; after switching domains, submit `https://casitorontomu.ca/sitemap.xml`.
+- In Google Search Console, add the actual public website URL as a property, verify ownership with an approved method, then submit the publicly accessible `sitemap.xml`. Request indexing of the main pages. For the branded GitHub Pages website, use the URL-prefix property `https://casitorontomu.github.io/`, verify ownership via Google’s supplied HTML file uploaded to the publishing root, submit `https://casitorontomu.github.io/sitemap.xml`, and request indexing of the homepage. Keep the verification file. If you later use a custom domain, update the Search Console property and sitemap accordingly.
 - Link the official website from the CASI Instagram/LinkedIn accounts and relevant TMU/CASI listings where permitted. Search indexing and ranking are not immediate or guaranteed.
 
 ## Maintaining the content

@@ -5,7 +5,7 @@ import json, html
 from datetime import datetime, timezone
 ROOT=Path(__file__).resolve().parent
 D=json.loads((ROOT/'site-data.json').read_text())
-M=D['members']; E=D['events']; email=D['email']; ig=D['instagram']; li=D['linkedin']; year=D['year']; linktree=D.get('linktree','https://linktr.ee/casitmu'); base=D.get('site_url','https://casiaero.github.io/Website/').rstrip('/')+'/'
+M=D['members']; E=D['events']; email=D['email']; ig=D['instagram']; li=D['linkedin']; year=D['year']; linktree=D.get('linktree','https://linktr.ee/casitmu'); base=D.get('site_url','https://casitorontomu.github.io/').rstrip('/')+'/'
 e=lambda s:html.escape(str(s),quote=True)
 arrow='<span class="arrow" aria-hidden="true">↗</span>'
 def link(url,label,style='btn secondary',external=False):
