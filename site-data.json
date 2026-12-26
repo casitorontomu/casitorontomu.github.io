@@ -1,0 +1,256 @@
+{
+  "year": "2026–2027",
+  "email": "casi@torontomu.ca",
+  "instagram": "https://www.instagram.com/casitmu/",
+  "linkedin": "https://www.linkedin.com/company/casitmu/",
+  "members": [
+    {
+      "id": 0,
+      "name": "Ali Askari",
+      "role": "Co-President",
+      "group": "Leadership",
+      "program": "Aerospace Engineering · 3rd year",
+      "bio": "Ali is in his third year of Aerospace Engineering and is returning to CASI to help bring students another year of great events.",
+      "linkedin": "https://www.linkedin.com/in/aliaskarica",
+      "size": "215.1%",
+      "pos": "46.0% 27.6%"
+    },
+    {
+      "id": 1,
+      "name": "Ekjot Kaur",
+      "role": "Co-President",
+      "group": "Leadership",
+      "program": "Aerospace Engineering · Co-op year",
+      "bio": "An aerospace student with a soft spot for the SR-71 Blackbird. Ekjot enjoys archery, hiking, plane spotting, good conversations, and trying new experiences.",
+      "linkedin": "https://www.linkedin.com/in/ekjot-kaur-574aa0223",
+      "size": "214.8%",
+      "pos": "46.0% 26.8%"
+    },
+    {
+      "id": 16,
+      "name": "Shiv Pinteshkumar Patel",
+      "role": "VP Corporate Relations",
+      "group": "Corporate",
+      "program": "Aerospace Engineering · Co-op year",
+      "bio": "Shiv is in his Aerospace Engineering co-op year. Outside of school he enjoys soccer, pickleball, hiking, and camping.",
+      "linkedin": "https://www.linkedin.com/in/shiv-pinteshkumar-patel",
+      "size": "222.2%",
+      "pos": "51.3% 29.2%"
+    },
+    {
+      "id": 6,
+      "name": "Moises Zhen Yu",
+      "role": "Vice President of Finance",
+      "group": "Leadership",
+      "program": "Aerospace Engineering · 3rd year",
+      "bio": "Moises is a third-year Aerospace Engineering student who loves travelling around the world.",
+      "linkedin": "https://www.linkedin.com/in/moises-zhenyu",
+      "size": "208.7%",
+      "pos": "45.8% 28.4%"
+    },
+    {
+      "id": 11,
+      "name": "Giorgio Armanio",
+      "role": "Vice President Administration",
+      "group": "Administration",
+      "program": "Aerospace Engineering · 2nd year",
+      "bio": "Giorgio is a second-year Aerospace Engineering student and a track and field athlete for TMU Bold.",
+      "linkedin": "https://www.linkedin.com/in/gioarmanio1",
+      "size": "207.2%",
+      "pos": "47.1% 34.8%"
+    },
+    {
+      "id": 13,
+      "name": "Kiura Kirubakaran",
+      "role": "Vice President of Marketing",
+      "group": "Marketing",
+      "program": "Aerospace Engineering (Spacecraft) · 4th year",
+      "bio": "Kiura is a fourth-year Aerospace Engineering student in the Spacecraft stream. She hopes CASI's industry nights, conferences and events help students build their networks and advance their career goals.",
+      "linkedin": "https://www.linkedin.com/in/kiurak",
+      "size": "204.3%",
+      "pos": "48.5% 31.6%"
+    },
+    {
+      "id": 5,
+      "name": "Mahishan Raveendran",
+      "role": "Vice President of Operations",
+      "group": "Operations",
+      "program": "Mechanical Engineering · 4th year",
+      "bio": "Mahishan is a fourth-year Mechanical Engineering student. He enjoys fishkeeping, hiking, working on cars, video games, and cooking.",
+      "linkedin": "https://www.linkedin.com/in/mahishan-raveendran",
+      "size": "213.4%",
+      "pos": "45.9% 29.2%"
+    },
+    {
+      "id": 2,
+      "name": "Toqa Alshwatreh",
+      "role": "Website Manager",
+      "group": "Marketing",
+      "program": "Master’s in Data Science and Analytics",
+      "bio": "Toqa is a master's student in Data Science and Analytics and CASI TMU's Web Manager. She is passionate about web development, design, and aerospace innovation, and loves extreme sports.",
+      "linkedin": "https://www.linkedin.com/in/toqa-alshwatreh",
+      "size": "218.1%",
+      "pos": "47.4% 22.8%"
+    },
+    {
+      "id": 12,
+      "name": "Gabrielle Muscat",
+      "role": "Marketing Specialist",
+      "group": "Marketing",
+      "program": "Aerospace Engineering · 2nd year",
+      "bio": "Gabrielle is excited to make a creative impact during her first term with CASI and contribute to its events.",
+      "linkedin": "https://www.linkedin.com/in/gabrielle-muscat",
+      "size": "207.0%",
+      "pos": "44.2% 28.4%"
+    },
+    {
+      "id": 14,
+      "name": "Amitabha Ghosh",
+      "role": "Corporate Relations Specialist",
+      "group": "Corporate",
+      "program": "Aerospace Engineering (Aircraft) · Co-op year",
+      "bio": "Amitabha is in the Aircraft stream of Aerospace Engineering and is currently on co-op. He is excited to return to CASI and help deliver upcoming events.",
+      "linkedin": "https://www.linkedin.com/in/aghosh05/",
+      "size": "224.4%",
+      "pos": "46.3% 23.6%"
+    },
+    {
+      "id": 15,
+      "name": "Veerhakeekat Kaur",
+      "role": "Corporate Relations Specialist",
+      "group": "Corporate",
+      "program": "Aerospace Engineering · 3rd year",
+      "bio": "Veerhakeekat is a third-year Aerospace Engineering student with a glider pilot licence. She previously worked repairing machines at the TMU gym.",
+      "size": "232.9%",
+      "pos": "46.5% 29.2%",
+      "linkedin": "https://www.linkedin.com/in/veerhakeekatkaur"
+    },
+    {
+      "id": 4,
+      "name": "George Coppa",
+      "role": "Operations Specialist",
+      "group": "Operations",
+      "program": "Aerospace Engineering · 3rd year",
+      "bio": "George is a third-year Aerospace Engineering student interested in rocketry and active controls.",
+      "linkedin": "https://www.linkedin.com/in/george-coppa-973770352",
+      "size": "211.6%",
+      "pos": "44.5% 28.4%"
+    },
+    {
+      "id": 3,
+      "name": "Shaqis Mohammed",
+      "role": "Operations Specialist",
+      "group": "Operations",
+      "program": "Aerospace Engineering · 2nd year",
+      "bio": "Shaqis is passionate about Formula 1, aviation, space and football. He is excited to meet new people and learn together through CASI.",
+      "linkedin": "https://www.linkedin.com/in/shaqismohammed/",
+      "size": "214.3%",
+      "pos": "41.9% 27.6%"
+    },
+    {
+      "id": 10,
+      "name": "Yanni Z. Martinez S.",
+      "role": "Administrative Specialist",
+      "group": "Administration",
+      "program": "Aerospace Engineering · 4th year",
+      "bio": "Yanni is in fourth-year Aerospace Engineering, loves video games, and counts the otter as a favourite animal.",
+      "linkedin": "https://www.linkedin.com/in/yanni-martinez-sarmiento-/",
+      "size": "214.0%",
+      "pos": "48.7% 31.6%"
+    },
+    {
+      "id": 7,
+      "name": "Maryam Basheer",
+      "role": "3rd Year Representative",
+      "group": "Representatives",
+      "program": "Aerospace Engineering · 3rd year",
+      "bio": "Maryam enjoys being part of design teams. Away from university, she likes spending time with friends, exploring new places, and finding ways to relax and recharge.",
+      "linkedin": "https://www.linkedin.com/in/maryambasheer",
+      "size": "206.1%",
+      "pos": "51.5% 28.4%"
+    },
+    {
+      "id": 8,
+      "name": "Devrushi Vyas",
+      "role": "2nd Year Representative",
+      "group": "Representatives",
+      "program": "Aerospace Engineering · 2nd year",
+      "bio": "Devrushi is passionate about motorsports, space and film, and is looking forward to a wonderful year with CASI.",
+      "linkedin": "https://www.linkedin.com/in/devrushi",
+      "size": "212.8%",
+      "pos": "47.3% 31.6%"
+    },
+    {
+      "id": 9,
+      "name": "Pavana Raveendran",
+      "role": "1st Year Representative",
+      "group": "Representatives",
+      "program": "Aerospace Engineering · 1st year",
+      "bio": "Pavana is a first-year Aerospace Engineering student who enjoys swimming and all things space and aviation. She is excited to get started with CASI.",
+      "size": "206.7%",
+      "pos": "47.1% 33.2%"
+    }
+  ],
+  "events": [
+    {
+      "id": "beyond-earth",
+      "category": "Conference",
+      "date": "March 14–15, 2026",
+      "title": "Beyond Earth: The Next Frontier",
+      "location": "Daphne Cockwell Centre 103/104 · TMU",
+      "description": "Two days of keynotes, panels, networking and a case competition exploring sustainable engineering for extreme and autonomous space operations.",
+      "photo": "conference-2",
+      "link": "conference.html",
+      "alt": "Conference participants and CASI organizers at Beyond Earth"
+    },
+    {
+      "id": "mhi-tour",
+      "category": "Industry",
+      "date": "November 2025",
+      "title": "MHI Industry Tour",
+      "location": "Industry visit",
+      "description": "Students explored an aerospace workplace and had the opportunity to connect with industry professionals.",
+      "photo": "mhi-3",
+      "alt": "CASI group inside the MHI facility"
+    },
+    {
+      "id": "compass",
+      "category": "Networking",
+      "date": "September 2025",
+      "title": "Engineer’s Compass Night",
+      "location": "TMU",
+      "description": "A fall kick-off event for aerospace students, bringing the community together for a night of connection and mentorship.",
+      "photo": "compass-1",
+      "alt": "Students networking at Engineer's Compass Night"
+    },
+    {
+      "id": "cosmic",
+      "category": "Community",
+      "date": "Summer 2025",
+      "title": "SEDS × Cosmic Vanguard",
+      "location": "Community event",
+      "description": "A summer space-community event celebrating student connections and aerospace engagement.",
+      "photo": "cosmic-2",
+      "alt": "Participants at the Cosmic Vanguard event"
+    },
+    {
+      "id": "industry-night",
+      "category": "Industry",
+      "date": "November 2025",
+      "title": "Aviation Industry Night",
+      "location": "Industry networking",
+      "description": "An opportunity for students to connect with the aviation industry and learn more about aerospace careers."
+    },
+    {
+      "id": "clash-of-cad",
+      "category": "Competition",
+      "date": "2026–2027 academic year",
+      "title": "Clash of CAD",
+      "location": "Student design competition",
+      "description": "A student-focused CAD competition. Follow CASI for details on future competitions."
+    }
+  ],
+  "site_url": "https://casiaero.github.io/Website/",
+  "upcoming": [],
+  "linktree": "https://linktr.ee/casitmu"
+}

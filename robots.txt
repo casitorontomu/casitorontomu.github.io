@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://casiaero.github.io/Website/sitemap.xml
